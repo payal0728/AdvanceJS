@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promises in Js</title>
+</head>
+<body>
+    <script>
+    let promise = new Promise((resolve, reject)=>{
+        fetchdata=()=>{
+
+        
+        let success=true;
+        if(success){
+            resolve("Programming successfully ")
+        }
+        else{
+            reject("Programming get Rejected")
+        }
+        }
+        setTimeout(fetchdata, 2000)
+    })
+
+    promise
+    .then((result)=>{
+        console.log("Success", result)
+    })
+    .catch((err)=>{
+        console.log("Failure", err) 
+    })
+    </script>
+    
+</body>
+</html>
